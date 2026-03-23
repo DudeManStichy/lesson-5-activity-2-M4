@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Join AND Pop</h1>
+    <p id="Join"></p>
+    <p id="FirstPop"></p>
+    <p id="SecondPop"></p>
+    <script>
+        var array = ["apple", "banana", "cherry", "mango", "orange"];
+        document.getElementById("Join").innerHTML = array.join(">");
+        document.getElementById("FirstPop").innerHTML = array;
+        document.getElementById("SecondPop").innerHTML = array.pop();
+    </script>
+</body>
+</html>
